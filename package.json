@@ -1,0 +1,30 @@
+{
+  "name": "dev",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/jatemostro2025-byte/dev#readme",
+  "bugs": {
+    "url": "https://github.com/jatemostro2025-byte/dev/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jatemostro2025-byte/dev.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "lint:check": "prettier --check .",
+    "lint:fix": "prettier --write ."
+  },
+  "dependencies": {
+    "next": "^13.1.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.4"
+  }
+}
